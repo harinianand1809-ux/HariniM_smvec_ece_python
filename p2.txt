@@ -1,0 +1,211 @@
+1.
+price = float(input("enter the number"))
+quantity =int(input("enter the number"))
+discount = float(input("enter the number" ))
+p = price*quantity
+d = p/discount
+print("Total price :",p)
+print("Discount :",d)
+print("Final amount:",p-d)
+
+2.
+s = int (input("Enter the seconds :"))
+h= s//3600
+r = s%3600
+m= r//60
+sec= r%60
+print ("hours:",h)
+print ("min:",m)
+print ("sec:",sec)
+
+3.
+mark = int (input( "Enter the mark:"))
+pass mark  = int (input( "Enter the pass mark:"))
+print("Passed:",mark >= pass mark )
+print(" distiction:" mark >= 90)
+print("Failed:",mark <pass mark)
+print("exartly 75:",mark == 75)
+print("not 100",mark != 100)
+
+4.logical [AND]:
+username = "student"
+password ="python123"
+
+eu = input("Enter username:")
+ep = input("Enter password:")
+
+uc = eu == username
+pc = ep == password
+
+login_success = uc and pc
+print("Username correct :", uc)
+print ("Password correct :", pc)
+print ("Login successful :", login_success)
+
+5.logical :
+mark = int (input("Enter your mark:"))
+si =input("Do you have a sport medal? (yes/No):")
+sm = si.lower() == "Yes"
+hm = mark >= 90
+eligible = hm or sm
+print("high mark:",hm)
+print("sport achievement:",sm)
+print("scholarship:",eligible)
+print("not eligible:",not eligible)
+
+6.assignment:
+b = int(input("Enter the amount:"))
+d = int (input("enter the amount:"))
+b += d
+print("total:",b )
+w = int (input("enter the amount:"))
+b -= w
+print("withdraw:",b)
+b *=2
+print("double:", b)
+b//=2
+print("division:", b )
+
+7.
+a=[10,20,30]
+b=[10,20,30]
+print ("Equal valued:", a==b)
+print ("Same object:", a is b)
+print ("Different Object: "a is not b)
+
+8.
+marks = [78,85,92,67]
+print (85 in marks)
+print(100 in marks)
+print(100 not in marks)
+
+9.
+ex:
+n= 82
+print(("Fail", "pass"[n>=50])
+
+10.
+a =20
+b= 40
+print(("b", "a"[a>b])
+
+11.
+a = 20
+b = 30
+print ((a, b[a>b>a])
+
+12.
+n = 10
+print(("3 digit" ,"2 digit")[10 <= n <=99])
+
+
+
+practice question :
+
+1. 
+num = int(input("Enter a number: "))
+lower = int(input("Enter lower limit: "))
+upper = int(input("Enter upper limit: "))
+
+print(num >= lower and num <= upper)
+
+2.
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+print("A in binary:", bin(a))
+print("B in binary:", bin(b))
+
+print("AND:", a & b)
+print("OR:", a | b)
+print("XOR:", a ^ b)
+
+3.
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+
+print("Addition:", a + b)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
+print("Division:", a / b)
+print("Floor Division:", a // b)
+print("Modulus:", a % b)
+print("Exponentiation:", a ** b)
+
+4.
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+a = a ^ b
+b = a ^ b
+a = a ^ b
+
+print("After swapping:")
+print("First number:", a)
+print("Second number:", b)
+
+5.
+a=[16,20,80]
+b=[16,20,80]
+print ("Equal valued:", a==b)
+print ("Same object:", a is b)
+print ("Different Object: "a is not b)
+
+6.
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+x = a
+y = b
+
+while b != 0:
+a, b = b, a % b
+
+print(x > 0 and y > 0 and a == 1)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
